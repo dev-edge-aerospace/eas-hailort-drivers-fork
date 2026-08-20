@@ -28,7 +28,7 @@ static void clear_sg_table(struct sg_table *sgt);
 
 #if LINUX_VERSION_CODE >= KERNEL_VERSION(5, 16, 0)
 // Import DMA_BUF namespace for needed kernels
-MODULE_IMPORT_NS(DMA_BUF);
+MODULE_IMPORT_NS("DMA_BUF");
 #endif /* LINUX_VERSION_CODE >= KERNEL_VERSION(5, 16, 0) */
 
 static int hailo_map_dmabuf(struct device *dev, int dmabuf_fd, enum dma_data_direction direction, struct sg_table *sgt,
